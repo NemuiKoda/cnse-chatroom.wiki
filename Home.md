@@ -16,9 +16,9 @@
 
 3. ## [[Getting Started]]
 
-- [Voraussetzungen](https://github.com/Kantouk/cnse-chatroom/wiki/GettingStarted#Voraussetzungen)
-- [Projekt clonen](https://github.com/Kantouk/cnse-chatroom/wiki/GettingStarted#Projektclonen)
-- [Entwicklungsumgebung einrichten](https://github.com/Kantouk/cnse-chatroom/wiki/GettingStarted#Entwicklungsumgebungeinrichten)
+- [Voraussetzungen](https://github.com/Kantouk/cnse-chatroom/wiki/Getting-Started#Voraussetzungen)
+- [Projekt clonen](https://github.com/Kantouk/cnse-chatroom/wiki/Getting-Started#projekt-klonen)
+- [Entwicklungsumgebung einrichten](https://github.com/Kantouk/cnse-chatroom/wiki/Getting-Started#Entwicklungsumgebungeinrichten)
 
 4. ## [[Deployment]]
 
