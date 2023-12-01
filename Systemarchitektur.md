@@ -31,11 +31,6 @@ Git-Repository.
 Git-Actions für automatisierten Build- und Deploy-Prozess.
 ...
 
-## Kubernetes (optional)
-Orchestrierung der Container in Google Kubernetes Engine (GKE).
-Kubernetes Secrets für sensible Informationen.
-...
-
 ## Google Cloud Platform (GCP)
 Cloud SQL für Datenbankverwaltung.
 GKE für Kubernetes-Orchestrierung (Cloud Run)
