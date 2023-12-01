@@ -12,7 +12,7 @@
 - [Backend](https://github.com/Kantouk/cnse-chatroom/wiki/Systemarchitektur#Backend)
 - [Datenbank](https://github.com/Kantouk/cnse-chatroom/wiki/Systemarchitektur#Datenbank)
 - [Docker](https://github.com/Kantouk/cnse-chatroom/wiki/Systemarchitektur#Docker)
-- [Google Cloud Platform (GCP)](https://github.com/Kantouk/cnse-chatroom/wiki/Systemarchitektur#GoogleCloudPlatform)
+- [Google Cloud Platform (GCP)](https://github.com/Kantouk/cnse-chatroom/wiki/Systemarchitektur#google-cloud-platform-gcp)
 
 3. ## [[Projektstruktur]]
 
